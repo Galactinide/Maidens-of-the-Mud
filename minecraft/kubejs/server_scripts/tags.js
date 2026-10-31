@@ -44,6 +44,10 @@ ServerEvents.tags('item', event => {
 
     //c:slime_balls
     event.add('c:slime_balls', 'kubejs:glutinous_mass')
+
+    //coffee beanz
+    event.add('mud:coffee_bean', 'farmersrespite:coffee_beans')
+    event.add('mud:coffee_bean', 'createcafe:roasted_coffee_beans')
         
 //closing brackets
 })

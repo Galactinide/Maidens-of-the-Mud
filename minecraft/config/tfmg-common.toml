@@ -31,7 +31,7 @@
 	#Firebox
 	[machines.firebox]
 		#.
-		#If set to true,fireboxes will require exhaust management.
+		#If set to true, fireboxes will require exhaust management.
 		fireboxExhaustRequirement = true
 		#.
 		#Determines the amount of fuel a firebox needs to run for 3 seconds.
@@ -138,20 +138,10 @@
 		# Default: 64
 		# Range: > 1
 		surfaceScannerMinimumRPM = 64
-		#.
-		#Y level surface scanner scan at.
-		# Default: -64
-		# Range: > -512
-		surfaceScannerScanDepth = -64
 
 	#.
 	#Polarizer
 	[machines.polarizer]
-		#.
-		#The minimum power required for a Polarizer to operate.
-		# Default: 2000
-		# Range: > 1
-		polarizerMinimumPower = 2000
 		#.
 		#How much FE can polarizer charge per tick.
 		# Default: 1000
@@ -167,25 +157,52 @@
 		# Range: > 1
 		cokeOvenMaxSize = 5
 
-#.
-#Worldgen Settings
-[deposits]
 	#.
-	#.
-	#Sets the maximum oil reserves a deposit can have.
-	# Default: 10000
-	# Range: > 1000
-	depositMaxReserves = 10000
-	#.
-	#Makes deposits bottomless.
-	infiniteDeposits = false
+	#Distillation Tower
+	[machines.distillation_tower]
+		#.
+		#The amount of ticks to decrement before the Distillation Tower can process a recipe, affected by heat level.
+		# Default: 1200
+		# Range: > 20
+		distillationRecipeGapTicks = 1200
 
 	#.
-	#Config options for TFMG's equipment
-	[deposits.equipment]
+	#Config options for TFMG's World Generation
+	[worldgen.v1]
+
 		#.
+		[worldgen.v1.toggles]
+			#Toggle individual world generation features.
+			oil_deposits = true
+			oil_wells = true
+			lead_ore = true
+			nickel_ore = true
+			lithium_ore = true
+			bauxite = true
+			galena = true
+			lignite = true
+			fireclay = true
+			sulfur = true
+			nether_fireclay = true
+
 		#.
-		#Changes the radius fire extinguishers can remove fire in.
-		# Default: 1
-		# Range: > 0
-		fireExtinguisherClearRadius = 1
+		#Oil Deposits
+		[worldgen.v1.oilDeposits]
+			#.
+			#Sets the maximum oil reserves a reservoir can have.
+			# Default: 10000
+			# Range: > 1000
+			depositMaxReserves = 10000
+			#.
+			#Makes oil reservoirs bottomless.
+			infiniteDeposits = false
+
+#.
+#Config options for TFMG's equipment
+[equipment]
+	#.
+	#.
+	#Changes the radius fire extinguishers can remove fire in.
+	# Default: 1
+	# Range: > 0
+	fireExtinguisherClearRadius = 1

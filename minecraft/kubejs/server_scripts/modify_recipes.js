@@ -50,6 +50,23 @@ ServerEvents.recipes(event =>{
         'minecraft:slime_ball',
         '#c:slime_balls'
     )
+    
+    //replace coffee beans with tag
+    event.replaceInput(
+        {
+            input: 'createcafe:roasted_coffee_beans'
+        },
+        'createcafe:roasted_coffee_beans',
+        '#mud:coffee_bean'
+    )
+
+    event.replaceInput(
+        {
+            input: 'farmersrespite:coffee_beans'
+        },
+        'farmersrespite:coffee_beans',
+        '#mud:coffee_bean'
+    )
 
 //Closing Brackets
 })
