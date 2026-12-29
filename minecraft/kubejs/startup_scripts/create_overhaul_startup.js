@@ -13,14 +13,6 @@ StartupEvents.registry('item', event => {
 
     //Uranium Processing
         //Main Pre Line
-        event.create('uranium_rich_gravel')
-            .displayName('Uranium-Rich Gravel')
-            .texture('mud:item/placeholder')
-            .maxStackSize(64)
-       event.create('dense_uranium_rich_gravel')
-            .displayName('Dense Uranium-Rich Gravel')
-            .texture('mud:item/placeholder')
-            .maxStackSize(64)
        event.create('uranium_rich_slurry')
             .displayName('Uranium-Rich Slurry')
             .texture('mud:item/placeholder')
@@ -59,6 +51,26 @@ StartupEvents.registry('item', event => {
             .displayName('Yellowslurry')
             .texture('mud:item/placeholder')
             .maxStackSize(64)
-    //
-
 })
+
+StartupEvents.registry('block', event => {
+
+    // Uranium Processing: Main Pre Line
+    event.create('autunite_gravel', 'falling')
+        .displayName('Autunite Gravel')
+        .soundType('gravel')
+        .hardness(0.6)
+        .resistance(0.6)
+        .texture('mud:block/autunite_gravel')
+        .tagBlock('minecraft:mineable/shovel')
+
+    event.create('uranium_rich_gravel', 'falling')
+        .displayName('Uranium Rich Gravel')
+        .soundType('gravel')
+        .hardness(0.8)
+        .resistance(0.8)
+        .texture('mud:block/uranium_rich_gravel')
+        .tagBlock('minecraft:mineable/shovel')
+})
+
+

@@ -67101,8 +67101,16 @@
     "maxWaterDepth": 55,
     "implosionChance": 0.67
   },
+  "kubejs:autunite_gravel": {
+    "maxWaterDepth": 10,
+    "implosionChance": 0.85
+  },
   "kubejs:cast_mould_blank": {
     "maxWaterDepth": 20,
+    "implosionChance": 0.85
+  },
+  "kubejs:uranium_rich_gravel": {
+    "maxWaterDepth": 10,
     "implosionChance": 0.85
   },
   "large_meals:mushroom_pot_pie_block": {
