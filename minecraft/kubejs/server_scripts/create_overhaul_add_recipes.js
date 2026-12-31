@@ -9,28 +9,30 @@ ServerEvents.recipes(event => {
 
     event.recipes.create.crushing(
         [
-            'kubejs:uranium_rich_gravel'
+            'kubejs:autunite_gravel'
         ],
         'createnuclear:autunite'
     )
 
     event.recipes.create.compacting(
-        'kubejs:dense_uranium_rich_gravel',
+        'kubejs:uranium_rich_gravel',
         [
-            Ingredient.of('kubejs:uranium_rich_gravel'),
-            Ingredient.of('kubejs:uranium_rich_gravel')
+            Ingredient.of('kubejs:autunite_gravel'),
+            Ingredient.of('kubejs:autunite_gravel')
         ]
     )
 
     event.recipes.create.splashing(
-        'kubejs:uranium_rich_slurry',
-        'kubejs:dense_uranium_rich_gravel'
+        [
+            'kubejs:uranium_rich_slurry',
+            'kubejs:uranium_poor_tailings'
+        ],
+        'kubejs:uranium_rich_gravel'
     )
 
     event.recipes.create.compacting(
         [
             'kubejs:pitchblende', 
-            'kubejs:uranium_poor_tailings'
         ],
         [
             'kubejs:uranium_rich_slurry',
@@ -59,7 +61,7 @@ ServerEvents.recipes(event => {
     //Offshoot Pre Line
     event.recipes.create.sequenced_assembly(
         [
-        CreateItem.of('kubejs:dense_uranium_rich_gravel', 0.4),
+        CreateItem.of('kubejs:uranium_rich_gravel', 0.4),
         CreateItem.of('create:crushed_raw_iron', 0.2),
         CreateItem.of('create:crushed_raw_gold', 0.2),
         CreateItem.of('create:crushed_raw_zinc', 0.2),
